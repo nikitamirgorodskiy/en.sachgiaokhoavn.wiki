@@ -1,0 +1,3 @@
+Chương trình sẽ mang đến Không gian trưng bày Di sản Văn hóa cồng chiêng Tây Nguyên, Nghệ thuật Xòe Thái, các gian hàng xúc tiến quảng bá du lịch vùng dân tộc thiểu số… đặc sắc.
+Dự kiến ngày 1/12 tới, Trung tâm Thông tin Du lịch (Cục Du lịch Quốc gia Việt Nam) sẽ khai mạc “Chương trình trưng bày Di sản Văn hóa Phi vật thể được UNESCO công nhận gắn với phát triển du lịch vùng đồng bào dân tộc thiểu số và miền núi,” tại Trung tâm Văn hóa Nghệ thuật 22 Hàng Buồm, quận Hoàn Kiếm, Hà Nội.
+[https://en.sachgiaokhoavn.com/kham-pha-di-san-van-hoa-gan-voi-du-lich-cong-dong-thieu-so-mien-nui/](https://en.sachgiaokhoavn.com/kham-pha-di-san-van-hoa-gan-voi-du-lich-cong-dong-thieu-so-mien-nui/)
