@@ -1,0 +1,2 @@
+Gameshow mới lên sóng “Của ngon vật lạ”, kết hợp khám phá văn hóa với ẩm thực vùng miền, đồng thời mang đến cho người tham gia và khán giả những trải nghiệm đầy thử thách, sáng tạo. Chương trình phát sóng vào 12h chủ nhật hằng tuần trên kênh VTV3.
+[https://en.sachgiaokhoavn.com/cua-ngon-vat-la-ton-vinh-am-thuc-viet/](https://en.sachgiaokhoavn.com/cua-ngon-vat-la-ton-vinh-am-thuc-viet/)
