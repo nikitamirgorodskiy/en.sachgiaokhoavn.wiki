@@ -1,0 +1,3 @@
+Cảnh quan hùng vĩ tuyệt vời
+Hà Giang là tỉnh miền núi vùng cao cực Bắc của Tổ quốc, cách Hà Nội 318 km theo đường bộ. “Nằm ở vùng đèo núi xa xôi phía Bắc của Việt Nam, chúng tôi trải nghiệm cung đường Hà Giang đầy ly kỳ bằng xe máy, đặc biệt là cơ hội trải nghiệm trên những những con đường núi vòng vèo, bám bấp bênh vào mép vách đá và len lỏi theo những góc khuất qua đỉnh núi đá vôi, xa xa là cánh đồng lúa xanh đẹp như tranh vẽ”, nhân vật trải nghiệm Cathy Finch chia sẻ trên trang Escape viết về hành trình chinh phục Hà Giang bằng xe máy.
+[https://en.sachgiaokhoavn.com/du-khach-quoc-te-an-tuong-hanh-trinh-kham-pha-ha-giang/](https://en.sachgiaokhoavn.com/du-khach-quoc-te-an-tuong-hanh-trinh-kham-pha-ha-giang/)
