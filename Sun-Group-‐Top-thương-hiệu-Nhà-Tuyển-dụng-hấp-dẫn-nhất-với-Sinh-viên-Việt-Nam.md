@@ -1,0 +1,3 @@
+Trong đó, Sun Group đã xuất sắc vượt qua hơn 720 ứng viên là các doanh nghiệp hàng đầu để lần thứ 4 liên tiếp được vinh danh “Top 100 nơi làm việc tốt nhất Việt Nam”.
+Đáng chú ý, tại Lễ trao giải năm nay, thương hiệu này đã phá “kỷ lục” lịch sử của các năm trước, khi lần đầu tiên được vinh danh cùng lúc ở 3 hạng mục: Top 100 Doanh nghiệp lớn có môi trường làm việc tốt nhất Việt Nam, Top 50 Thương hiệu Nhà Tuyển dụng hấp dẫn nhất với Sinh viên Việt Nam năm 2023 và Top 15 Doanh nghiệp tiêu biểu có Nguồn Nhân lực Hạnh phúc.
+[https://en.sachgiaokhoavn.com/sun-group-top-thuong-hieu-nha-tuyen-dung-hap-dan-nhat-voi-sinh-vien-viet-nam/](https://en.sachgiaokhoavn.com/sun-group-top-thuong-hieu-nha-tuyen-dung-hap-dan-nhat-voi-sinh-vien-viet-nam/)
