@@ -1,0 +1,3 @@
+Sự kiện Taste Studio lần thứ hai với chủ đề “Ngọc ngà sắc Việt”, là tiếng nói tôn vinh kho tàng truyện cổ dân gian được truyền thừa qua bao thế hệ, lấy cảm hứng từ huyền thoại về gốc tích của người Việt, Lạc Long Quân và Âu Cơ.
+Trong không gian trác tuyệt của nhà hàng Ocean Club, các tài hoa ẩm thực và nghệ thuật sẽ mang đến vô vàn trải nghiệm đa giác quan với những tình tiết và diễn biến được liên kết đầy tinh vi.
+[https://en.sachgiaokhoavn.com/am-thuc-tuong-tac-co-1-0-2/](https://en.sachgiaokhoavn.com/am-thuc-tuong-tac-co-1-0-2/)
